@@ -36,6 +36,14 @@ Read the current privacy information at:
 
 https://eggpdf.com/privacy
 
+## Example: merge two sample PDFs
+
+1. Open [eggPDF](https://eggpdf.com/) and select the merge tool.
+2. Add two non-sensitive sample PDFs, arrange them and save the merged file.
+3. For this supported workflow, the selected document contents are handled in your browser.
+
+**Design decision:** Keep supported document operations on the device rather than building a server-side document upload and processing flow.
+
 ## Learn about PDF files
 
 eggPDF also publishes practical guides about PDF formats and common document workflows:
