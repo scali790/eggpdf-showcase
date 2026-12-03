@@ -2,6 +2,10 @@
 
 **Privacy-first PDF tools that run in your browser.**
 
+![Illustrative merge workflow · applies to supported local tools](assets/workflow-mockup.svg)
+
+*Illustrative mockup with fictional data. It shows the workflow, not a screenshot of the product.*
+
 Official website: https://eggpdf.com
 
 This repository is the official public product profile for **eggPDF**, the browser-based PDF toolkit available at **eggpdf.com**.
